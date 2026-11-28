@@ -207,7 +207,104 @@ R-10 & 5 & 3 & 3\\
 \end{tabular}
 \end{center}
 
+\subsection{Justificación preliminar de las valoraciones}
+
+Las siguientes hipótesis sirven para revisar las puntuaciones
+propuestas. No representan estimaciones verificadas de tiempo,
+riesgo ni acuerdos de la negociación. Se deben contrastar con
+la tarjeta del desarrollador y las posiciones de los demás roles.
+
+\begin{description}
+    \item[R-01 ($V=5$, $R=4$, $E=3$).] La inscripción en línea
+    sustituiría el trámite manual. El riesgo sería bajo si se dispone
+    de los datos académicos necesarios; el esfuerzo sería medio por
+    el desarrollo y las pruebas del flujo de inscripción.
+
+    \item[R-02 ($V=5$, $R=3$, $E=3$).] La validación evitaría
+    inscripciones incompatibles con los prerrequisitos y cupos.
+    El control de solicitudes simultáneas y las reglas académicas
+    justifican estimaciones medias de riesgo y esfuerzo.
+
+    \item[R-03 ($V=3$, $R=2$, $E=2$).] El pago en línea aportaría
+    comodidad, aunque no sustituye la inscripción académica.
+    La dependencia de una pasarela externa, su integración y las
+    pruebas de transacciones podrían elevar el riesgo y el esfuerzo.
+
+    \item[R-04 ($V=5$, $R=4$, $E=3$).] La bitácora permitiría
+    identificar quién autorizó cada cambio. El riesgo bajo supone
+    disponer de mecanismos confiables de registro; el esfuerzo medio
+    considera la protección de la bitácora contra modificaciones.
+
+    \item[R-05 ($V=4$, $R=4$, $E=4$).] La aprobación de excepciones
+    reduciría trámites manuales. El riesgo y esfuerzo bajos presuponen
+    que los permisos y las reglas de aprobación estén definidos.
+
+    \item[R-06 ($V=5$, $R=2$, $E=2$).] La integración aporta los
+    datos necesarios para las inscripciones. Mientras no se confirme
+    la disponibilidad y compatibilidad de las interfaces existentes,
+    se considera una hipótesis de riesgo y esfuerzo altos.
+
+    \item[R-07 ($V=5$, $R=2$, $E=2$).] Atender a 3000 usuarios
+    concurrentes con respuestas inferiores a tres segundos en el
+    95\% de las solicitudes es importante para el inicio del periodo.
+    Las pruebas de carga y la optimización pueden exigir recursos
+    adicionales, lo que motiva las estimaciones altas.
+
+    \item[R-08 ($V=2$, $R=2$, $E=1$).] Una aplicación nativa
+    ofrece otro canal de acceso, pero el sistema web ya contempla
+    la inscripción. El desarrollo y las pruebas en Android e iOS
+    podrían incrementar considerablemente el esfuerzo y el riesgo.
+
+    \item[R-09 ($V=4$, $R=4$, $E=4$).] Los reportes facilitarían
+    el seguimiento de inscritos por parte de la gerencia. El riesgo
+    y esfuerzo bajos dependen de contar con datos estructurados y
+    consultas de alcance limitado.
+
+    \item[R-10 ($V=5$, $R=3$, $E=3$).] La protección de datos
+    constituye una exigencia del caso. El cifrado y la gestión del
+    consentimiento requieren diseño y pruebas de seguridad. Las
+    estimaciones medias no eliminan la obligación de cumplimiento.
+\end{description}
+
+\subsection{Cálculo y orden preliminar}
+
+Al aplicar la ecuación (1) a las estimaciones de ejemplo se obtiene
+la siguiente clasificación provisional. Los requisitos con igual
+puntaje comparten posición; el grupo deberá confirmar el tratamiento
+de los empates. Esta tabla no constituye el resultado de la votación colectiva.
+
+\begin{center}
+\begin{tabular}{lccccc}
+\toprule
+ID & $V$ & $R$ & $E$ & $P$ & Orden\\
+\midrule
+R-01 & 5 & 4 & 3 & 4{,}1 & 1\\
+R-04 & 5 & 4 & 3 & 4{,}1 & 1\\
+R-05 & 4 & 4 & 4 & 4{,}0 & 3\\
+R-09 & 4 & 4 & 4 & 4{,}0 & 3\\
+R-02 & 5 & 3 & 3 & 3{,}8 & 5\\
+R-10 & 5 & 3 & 3 & 3{,}8 & 5\\
+R-06 & 5 & 2 & 2 & 3{,}2 & 7\\
+R-07 & 5 & 2 & 2 & 3{,}2 & 7\\
+R-03 & 3 & 2 & 2 & 2{,}4 & 9\\
+R-08 & 2 & 2 & 1 & 1{,}7 & 10\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Aspectos para contrastar con MoSCoW}
+
+Para la revisión grupal, se propone comprobar si las dependencias
+académicas (R-06), las exigencias de rendimiento (R-07) y la protección
+de datos (R-10) requieren una prioridad distinta de la sugerida por
+el puntaje. Un resultado bajo debido al riesgo o al esfuerzo no
+implica que un requisito obligatorio pueda excluirse. La comparación
+específica queda pendiente de la clasificación MoSCoW acordada.
+
 \subsection{Resultados de la votación}
+
+Pendiente de registrar los valores consensuados, recalcular los puntajes
+y contrastar el orden con la clasificación MoSCoW del grupo.
 
 \begin{tabularx}{\textwidth}{@{}lcccccY@{}}
 \toprule
@@ -243,7 +340,7 @@ Tipo de conflicto & Acuerdo: qué cede y qué gana cada rol\\
 Pendiente de completar por el grupo: herramienta, versión,
 propósito y verificación del apoyo utilizado.
 
-\nocite{*}
+
 
 \printbibliography[title={Referencias}]
 
