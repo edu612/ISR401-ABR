@@ -4,6 +4,8 @@
 \usepackage[spanish]{babel}
 \usepackage[margin=2cm]{geometry}
 \usepackage{array,tabularx,booktabs,amsmath}
+\usepackage[backend=biber,style=ieee,sorting=none]{biblatex}
+\addbibresource{referencias.bib}
 \usepackage[hidelinks]{hyperref}
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 \renewcommand{\arraystretch}{1.35}
@@ -82,4 +84,6 @@ N.º & Requisitos y roles & Posición de cada rol & Tipo de conflicto & Acuerdo:
 
 \section{Declaración de uso de IA}
 Pendiente de completar por el grupo: herramienta, versión, propósito y verificación del apoyo utilizado.
+\nocite{*}
+\printbibliography[title={Referencias}]
 \end{document}
