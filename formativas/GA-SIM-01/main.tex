@@ -6,11 +6,12 @@
 \usepackage[spanish]{babel}
 \usepackage[margin=2cm]{geometry}
 \usepackage{array,tabularx,booktabs,amsmath}
-\usepackage[backend=biber,style=ieee,sorting=none]{biblatex}
+\usepackage[backend=bibtex,style=ieee,sorting=none]{biblatex}
 \addbibresource{referencias.bib}
 \usepackage[hidelinks]{hyperref}
 
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
 \renewcommand{\arraystretch}{1.35}
 
 \begin{document}
@@ -53,22 +54,35 @@ RIVERA RODRIGUEZ JOSEPH JEREMY\\[0.5cm]
 
 \section{Priorización MoSCoW}
 
-\begin{tabularx}{\textwidth}{@{}llYY@{}}
+Como gerente, primero priorizo que el sistema permita completar la matr\'icula sin errores y
+proteja la informaci\'on de los estudiantes. Uso \textit{Must} para lo imprescindible en la primera
+versi\'on, \textit{Should} para lo importante que puede entrar despu\'es, \textit{Could} para lo que
+aporta valor si alcanza el tiempo y \textit{Won't} para lo que dejar\'ia fuera de esta versi\'on.
+
+La tabla recoge mi postura inicial sobre los diez requisitos y las razones de negocio que llevar\'ia
+a la negociaci\'on. A\'un falta registrar las posiciones de los otros roles y el acuerdo final; por
+eso no presento estas prioridades como una decisi\'on del grupo.
+
+\begin{center}
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}lL{2.0cm}YY@{}}
 \toprule
-ID & Categoría & Justificación del acuerdo & Roles a favor/en contra\\
+ID & MoSCoW & Justificaci\'on desde Gerencia & Mi postura para negociar\\
 \midrule
-R-01 & -- & -- & --\\
-R-02 & -- & -- & --\\
-R-03 & -- & -- & --\\
-R-04 & -- & -- & --\\
-R-05 & -- & -- & --\\
-R-06 & -- & -- & --\\
-R-07 & -- & -- & --\\
-R-08 & -- & -- & --\\
-R-09 & -- & -- & --\\
-R-10 & -- & -- & --\\
+R-01 & Must & La inscripci\'on en l\'inea es el prop\'osito principal. Si no se puede completar all\'i, el sistema no resuelve la necesidad central. & No la bajar\'ia de Must.\\
+R-02 & Must & No confirmar\'ia una matr\'icula sin revisar prerrequisitos y cupo; un error afecta al estudiante y genera trabajo posterior para el \textit{\'area acad\'emica}. & Puedo ajustar el flujo cuando el \textit{\'area acad\'emica} confirme sus reglas.\\
+R-03 & Could & El pago en l\'inea facilita el tr\'amite, pero puede esperar si se mantiene una v\'ia de pago existente. & Acepto diferirlo si no bloquea la matr\'icula.\\
+R-04 & Should & La trazabilidad ayuda a explicar cambios y atender reclamos; empezar\'ia por registrar las acciones sensibles. & Estoy dispuesto a comenzar con una bit\'acora b\'asica.\\
+R-05 & Should & La aprobaci\'on de excepciones importa, aunque al inicio puede revisarse manualmente si las reglas a\'un no est\'an definidas. & Prefiero no automatizar excepciones hasta acordar qui\'en las autoriza.\\
+R-06 & Must & La integraci\'on evita volver a ingresar datos acad\'emicos y reduce errores; antes hay que confirmar con TI que la conexi\'on sea posible. & Mantengo la prioridad y revisar\'ia con TI el mecanismo disponible.\\
+R-07 & Must & Al inicio del periodo se concentran las matr\'iculas. Necesito que el sistema responda en ese momento; confirmar\'ia con TI el umbral de 3000 usuarios y tres segundos. & Mantengo la prioridad alta y validar\'ia la cifra con datos.\\
+R-08 & Won't (esta versi\'on) & Una aplicaci\'on nativa agrega desarrollo y mantenimiento; para empezar prefiero que el sistema web se use desde el celular. & La reconsiderar\'ia si los usuarios muestran esa necesidad.\\
+R-09 & Should & Los reportes ayudan a la direcci\'on a revisar la matr\'icula, pero no son necesarios para que cada estudiante se inscriba. & Acepto empezar con reportes sencillos.\\
+R-10 & Must & El sistema manejar\'a datos de estudiantes; no dejar\'ia los controles b\'asicos de acceso y protecci\'on para una versi\'on futura. & No ceder\'ia la protecci\'on b\'asica; el detalle se puede acordar.\\
 \bottomrule
 \end{tabularx}
+\normalsize
+\end{center}
 
 \section{Votación ponderada}
 

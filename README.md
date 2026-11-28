@@ -1,33 +1,22 @@
-# ISR401 · GA-PRAC-01
+# ISR401-ABR
 
-En este repositorio estamos armando en grupo la comparación de modelos de proceso de requisitos aplicada a los cuatro escenarios de la guía. 
+Repositorio de trabajo de la asignatura Ingeniería de Requerimientos (ISR-401).
 
-## Archivos del informe
+## GA-SIM-01 · Priorización y negociación
 
-- `FORM-PC-01/main.tex`: fuente LaTeX del avance.
-- `FORM-PC-01/referencias.bib`: referencias editables en formato BibTeX.
-- `FORM-PC-01/main.pdf`: informe compilado.
-- `FORM-PC-01/compilar.py`: script de compilación.
+El informe y sus fuentes están en [`formativas/GA-SIM-01/`](formativas/GA-SIM-01/):
 
-## Compilar el PDF
+- `main.tex`: informe editable.
+- `referencias.bib`: bibliografía IEEE.
+- `main.pdf`: informe compilado.
+- `compilar.py`: script para regenerar el PDF.
 
-Se necesita Python 3. El script usa Tectonic para compilar LaTeX. Desde la carpeta raíz del repositorio ejecuta:
+### Compilar
 
-```powershell
-python .\FORM-PC-01\compilar.py
-```
-
-Si Tectonic ya está instalado, el script compila el archivo y actualiza `FORM-PC-01/main.pdf`. Si no lo encuentra, pregunta si quieres instalarlo; al aceptar, descarga el ejecutable oficial, lo agrega al `PATH` del usuario y continúa con la compilación. En compilaciones posteriores detecta la instalación y solo genera el PDF.
-
-También puedes ejecutar el script desde la carpeta `FORM-PC-01`:
+Necesitas Python 3 y Tectonic. Desde la raíz del repositorio ejecuta:
 
 ```powershell
-cd .\FORM-PC-01
-python .\compilar.py
+python .\formativas\GA-SIM-01\compilar.py
 ```
 
-La primera compilación puede necesitar conexión a Internet para que Tectonic descargue los paquetes LaTeX que falten. Para usar Tectonic en otro sistema operativo, consulta https://tectonic-typesetting.github.io/install.html.
-
-## Alcance actual
-
-Este es un avance de trabajo: incluye los criterios de comparación y la matriz, elección y riesgos para los dos primeros escenarios. El grupo completará los otros escenarios y el apartado de actores y framework antes de cerrar la entrega.
+El script detecta Tectonic; si no está instalado, pregunta si quieres instalarlo y agregarlo al `PATH` del usuario. La primera compilación requiere conexión a Internet para descargar los paquetes LaTeX que falten. La bibliografía usa BibLaTeX con el backend BibTeX que ejecuta Tectonic.
