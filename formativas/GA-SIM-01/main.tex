@@ -1,4 +1,6 @@
+
 \documentclass[11pt,a4paper]{article}
+
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[spanish]{babel}
@@ -7,32 +9,50 @@
 \usepackage[backend=biber,style=ieee,sorting=none]{biblatex}
 \addbibresource{referencias.bib}
 \usepackage[hidelinks]{hyperref}
+
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 \renewcommand{\arraystretch}{1.35}
+
 \begin{document}
+
 \begin{titlepage}
+
 \centering
+
 {\Large Universidad Técnica Estatal de Quevedo\par}
+
 \vspace{0.5cm}
+
 Facultad de Ciencias de la Computación\\
 Carrera de Software\\
 Ingeniería de Requerimientos (ISR-401)\\
 4to nivel -- Paralelo A
+
 \vfill
+
 {\LARGE\bfseries GA-SIM-01\par}
+
 \vspace{0.4cm}
+
 {\Large Simulación: priorización y negociación entre roles\par}
+
 \vfill
+
 \textbf{Integrantes:}\\
 ALVAREZ RUBIO RAI EDUARDO\\
 BRIONES SOLORZANO WILLIAM ADRIAN\\
 RIVERA RODRIGUEZ JOSEPH JEREMY\\[0.5cm]
+
 \textbf{Docente:} Gleiston Cicerón Guerrero Ulloa, PhD\\
 \textbf{Periodo:} SPA 2026--2027\\
 \textbf{Fecha de entrega:} 28 de noviembre de 2026
+
 \vfill
+
 \end{titlepage}
+
 \section{Priorización MoSCoW}
+
 \begin{tabularx}{\textwidth}{@{}llYY@{}}
 \toprule
 ID & Categoría & Justificación del acuerdo & Roles a favor/en contra\\
@@ -51,11 +71,119 @@ R-10 & -- & -- & --\\
 \end{tabularx}
 
 \section{Votación ponderada}
-Valor de negocio ($V$): 40\%; riesgo técnico ($R$): 30\%; esfuerzo ($E$): 30\%. Cada criterio se puntúa de 1 a 5. Para riesgo y esfuerzo, 5 representa el nivel más bajo.
+
+\subsection{Fundamento}
+
+La priorización de requisitos permite establecer un orden
+de implementación considerando su importancia y los recursos
+disponibles. La votación ponderada facilita la comparación
+de requisitos mediante diferentes criterios de evaluación
+\cite{wiegers2013,ireb2026}.
+
+\subsection{Criterios de evaluación}
+
+Para el sistema de inscripciones universitarias, la guía
+de la actividad GA-SIM-01 establece los siguientes criterios:
+
+\begin{itemize}
+    \item \textbf{Valor de negocio ($V$ -- 40\%):}
+    importancia del requisito para la universidad y
+    el proceso de inscripciones.
+
+    \item \textbf{Riesgo técnico ($R$ -- 30\%):}
+    nivel de incertidumbre técnica asociado a la
+    implementación del requisito.
+
+    \item \textbf{Esfuerzo ($E$ -- 30\%):}
+    tiempo y recursos necesarios para desarrollar
+    el requisito.
+\end{itemize}
+
+Cada criterio se evalúa mediante una escala de 1 a 5.
+El valor de negocio utiliza una escala directa, mientras
+que el riesgo técnico y el esfuerzo utilizan una escala
+inversa.
+
+\begin{center}
+\begin{tabular}{cccc}
+\toprule
+Puntuación & Valor de negocio & Riesgo técnico & Esfuerzo\\
+\midrule
+1 & Muy bajo & Muy alto & Muy alto\\
+2 & Bajo & Alto & Alto\\
+3 & Medio & Medio & Medio\\
+4 & Alto & Bajo & Bajo\\
+5 & Muy alto & Muy bajo & Muy bajo\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Cálculo del puntaje ponderado}
+
+El puntaje de cada requisito se obtiene mediante la
+siguiente expresión:
+
 \begin{equation}
 P=0{,}40V+0{,}30R+0{,}30E
 \end{equation}
-\begin{tabularx}{\textwidth}{@{}lcccc c Y@{}}
+
+El resultado se encuentra entre 1 y 5. Los requisitos
+se ordenan de mayor a menor puntaje y posteriormente
+se comparan con la clasificación MoSCoW acordada por
+el grupo.
+
+Como ejemplo ilustrativo, si un requisito recibe una
+valoración de 5 en valor de negocio, 4 en riesgo técnico
+y 3 en esfuerzo, su puntaje se calcula de la siguiente
+manera:
+
+\begin{align*}
+P &= 0{,}40(5)+0{,}30(4)+0{,}30(3)\\
+P &= 2{,}00+1{,}20+0{,}90\\
+P &= 4{,}10
+\end{align*}
+
+\subsection{Valoración de los requisitos}
+
+Las puntuaciones de valor de negocio, riesgo técnico y
+esfuerzo deben establecerse mediante la participación de
+los cuatro roles representados en la simulación.
+
+La valoración técnica considera las dependencias entre
+requisitos, las integraciones externas, la seguridad de
+los datos y los recursos necesarios para implementar la
+primera versión del sistema de inscripciones universitarias.
+
+Para preparar la negociación, se identifican los siguientes
+aspectos técnicos de cada requisito:
+
+\begin{center}
+\begin{tabularx}{\textwidth}{@{}lY@{}}
+\toprule
+ID & Aspecto técnico por evaluar\\
+\midrule
+R-01 & Implementación del proceso de inscripción en línea.\\
+R-02 & Validación de prerrequisitos y control simultáneo de cupos.\\
+R-03 & Integración con una pasarela de pagos externa.\\
+R-04 & Integridad y trazabilidad de los registros de auditoría.\\
+R-05 & Gestión de permisos y aprobación de excepciones.\\
+R-06 & Compatibilidad con el sistema académico institucional.\\
+R-07 & Infraestructura, optimización y pruebas de rendimiento.\\
+R-08 & Desarrollo y mantenimiento de aplicaciones para Android e iOS.\\
+R-09 & Consultas y generación de reportes gerenciales.\\
+R-10 & Cifrado, consentimiento informado y protección de datos personales.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+Estos aspectos constituyen elementos de análisis previo
+a la votación. Las puntuaciones definitivas deberán
+corresponder a los acuerdos alcanzados durante la
+negociación grupal.
+
+\subsection{Resultados de la votación}
+
+\begin{tabularx}{\textwidth}{@{}lcccccY@{}}
 \toprule
 ID & V & R & E & P & Orden & Diferencia con MoSCoW y explicación\\
 \midrule
@@ -73,9 +201,11 @@ R-10 & -- & -- & -- & -- & -- & --\\
 \end{tabularx}
 
 \section{Conflictos resueltos}
+
 \begin{tabularx}{\textwidth}{@{}lYYYY@{}}
 \toprule
-N.º & Requisitos y roles & Posición de cada rol & Tipo de conflicto & Acuerdo: qué cede y qué gana cada rol\\
+N.º & Requisitos y roles & Posición de cada rol &
+Tipo de conflicto & Acuerdo: qué cede y qué gana cada rol\\
 \midrule
 1 & -- & -- & -- & --\\
 2 & -- & -- & -- & --\\
@@ -83,7 +213,12 @@ N.º & Requisitos y roles & Posición de cada rol & Tipo de conflicto & Acuerdo:
 \end{tabularx}
 
 \section{Declaración de uso de IA}
-Pendiente de completar por el grupo: herramienta, versión, propósito y verificación del apoyo utilizado.
+
+Pendiente de completar por el grupo: herramienta, versión,
+propósito y verificación del apoyo utilizado.
+
 \nocite{*}
+
 \printbibliography[title={Referencias}]
+
 \end{document}
