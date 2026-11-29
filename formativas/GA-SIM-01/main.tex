@@ -6,8 +6,7 @@
 \usepackage[spanish]{babel}
 \usepackage[margin=2cm]{geometry}
 \usepackage{array,tabularx,booktabs,amsmath}
-\usepackage[backend=bibtex,style=ieee,sorting=none]{biblatex}
-\addbibresource{referencias.bib}
+
 \usepackage[hidelinks]{hyperref}
 
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
@@ -54,31 +53,29 @@
 	
 	\section{Priorización MoSCoW}
 	
-	Como gerente, primero priorizo que el sistema permita completar la matr\'icula sin errores y
-	proteja la informaci\'on de los estudiantes. Uso \textit{Must} para lo imprescindible en la primera
+	Desde nuestra perspectiva de gerencia, priorizamos que el sistema permita completar la matr\'icula sin errores y
+	proteja la informaci\'on de los estudiantes. Usamos \textit{Must} para lo imprescindible en la primera
 	versi\'on, \textit{Should} para lo importante que puede entrar despu\'es, \textit{Could} para lo que
-	aporta valor si alcanza el tiempo y \textit{Won't} para lo que dejar\'ia fuera de esta versi\'on.
+	aporta valor si alcanza el tiempo y \textit{Won't} para lo que dejaríamos fuera de esta versi\'on.
 	
-	La tabla recoge mi postura inicial sobre los diez requisitos y las razones de negocio que llevar\'ia
-	a la negociaci\'on. A\'un falta registrar las posiciones de los otros roles y el acuerdo final; por
-	eso no presento estas prioridades como una decisi\'on del grupo.
+	En la tabla presentamos nuestra postura inicial desde gerencia sobre los diez requisitos y las razones de negocio para la negociación. Todavía debemos registrar las posiciones de los otros roles y el acuerdo final; por eso no presentamos estas prioridades como una decisión colectiva.
 	
 	\begin{center}
 		\footnotesize
 		\begin{tabularx}{\textwidth}{@{}lL{2.0cm}YY@{}}
 			\toprule
-			ID & MoSCoW & Justificaci\'on desde Gerencia & Mi postura para negociar\\
+			ID & MoSCoW & Justificaci\'on desde Gerencia & Postura de gerencia para negociar\\
 			\midrule
-			R-01 & Must & La inscripci\'on en l\'inea es el prop\'osito principal. Si no se puede completar all\'i, el sistema no resuelve la necesidad central. & No la bajar\'ia de Must.\\
-			R-02 & Must & No confirmar\'ia una matr\'icula sin revisar prerrequisitos y cupo; un error afecta al estudiante y genera trabajo posterior para el \textit{\'area acad\'emica}. & Puedo ajustar el flujo cuando el \textit{\'area acad\'emica} confirme sus reglas.\\
-			R-03 & Could & El pago en l\'inea facilita el tr\'amite, pero puede esperar si se mantiene una v\'ia de pago existente. & Acepto diferirlo si no bloquea la matr\'icula.\\
-			R-04 & Should & La trazabilidad ayuda a explicar cambios y atender reclamos; empezar\'ia por registrar las acciones sensibles. & Estoy dispuesto a comenzar con una bit\'acora b\'asica.\\
-			R-05 & Should & La aprobaci\'on de excepciones importa, aunque al inicio puede revisarse manualmente si las reglas a\'un no est\'an definidas. & Prefiero no automatizar excepciones hasta acordar qui\'en las autoriza.\\
-			R-06 & Must & La integraci\'on evita volver a ingresar datos acad\'emicos y reduce errores; antes hay que confirmar con TI que la conexi\'on sea posible. & Mantengo la prioridad y revisar\'ia con TI el mecanismo disponible.\\
-			R-07 & Must & Al inicio del periodo se concentran las matr\'iculas. Necesito que el sistema responda en ese momento; confirmar\'ia con TI el umbral de 3000 usuarios y tres segundos. & Mantengo la prioridad alta y validar\'ia la cifra con datos.\\
-			R-08 & Won't (esta versi\'on) & Una aplicaci\'on nativa agrega desarrollo y mantenimiento; para empezar prefiero que el sistema web se use desde el celular. & La reconsiderar\'ia si los usuarios muestran esa necesidad.\\
-			R-09 & Should & Los reportes ayudan a la direcci\'on a revisar la matr\'icula, pero no son necesarios para que cada estudiante se inscriba. & Acepto empezar con reportes sencillos.\\
-			R-10 & Must & El sistema manejar\'a datos de estudiantes; no dejar\'ia los controles b\'asicos de acceso y protecci\'on para una versi\'on futura. & No ceder\'ia la protecci\'on b\'asica; el detalle se puede acordar.\\
+			R-01 & Must & La inscripci\'on en l\'inea es el prop\'osito principal. Si no se puede completar all\'i, el sistema no resuelve la necesidad central. & No la bajaríamos de Must.\\
+			R-02 & Must & No confirmaríamos una matr\'icula sin revisar prerrequisitos y cupo; un error afecta al estudiante y genera trabajo posterior para el \textit{\'area acad\'emica}. & Podemos ajustar el flujo cuando el \textit{\'area acad\'emica} confirme sus reglas.\\
+			R-03 & Could & El pago en l\'inea facilita el tr\'amite, pero puede esperar si se mantiene una v\'ia de pago existente. & Aceptamos diferirlo si no bloquea la matr\'icula.\\
+			R-04 & Should & La trazabilidad ayuda a explicar cambios y atender reclamos; empezaríamos por registrar las acciones sensibles. & Estamos dispuestos a comenzar con una bit\'acora b\'asica.\\
+			R-05 & Should & La aprobaci\'on de excepciones importa, aunque al inicio puede revisarse manualmente si las reglas a\'un no est\'an definidas. & Preferimos no automatizar excepciones hasta acordar qui\'en las autoriza.\\
+			R-06 & Must & La integraci\'on evita volver a ingresar datos acad\'emicos y reduce errores; antes hay que confirmar con TI que la conexi\'on sea posible. & Mantenemos la prioridad y revisaríamos con TI el mecanismo disponible.\\
+			R-07 & Must & Al inicio del periodo se concentran las matr\'iculas. Necesitamos que el sistema responda en ese momento; confirmaríamos con TI el umbral de 3000 usuarios y tres segundos. & Mantenemos la prioridad alta y validaríamos la cifra con datos.\\
+			R-08 & Won't (esta versi\'on) & Una aplicaci\'on nativa agrega desarrollo y mantenimiento; para empezar preferimos que el sistema web se use desde el celular. & La reconsideraríamos si los usuarios muestran esa necesidad.\\
+			R-09 & Should & Los reportes ayudan a la direcci\'on a revisar la matr\'icula, pero no son necesarios para que cada estudiante se inscriba. & Aceptamos empezar con reportes sencillos.\\
+			R-10 & Must & El sistema manejar\'a datos de estudiantes; no dejaríamos los controles b\'asicos de acceso y protecci\'on para una versi\'on futura. & No cederíamos la protecci\'on b\'asica; el detalle se puede acordar.\\
 			\bottomrule
 		\end{tabularx}
 		\normalsize
@@ -91,8 +88,7 @@
 	La priorización de requisitos permite establecer un orden
 	de implementación considerando su importancia y los recursos
 	disponibles. La votación ponderada facilita la comparación
-	de requisitos mediante diferentes criterios de evaluación
-	\cite{wiegers2013,ireb2026}.
+	de requisitos mediante diferentes criterios de evaluación.
 	
 	\subsection{Criterios de evaluación}
 	
@@ -113,7 +109,7 @@
 		el requisito.
 	\end{itemize}
 	
-	Cada criterio se evalúa mediante una escala de 1 a 5.
+	Evaluamos cada criterio mediante una escala de 1 a 5.
 	El valor de negocio utiliza una escala directa, mientras
 	que el riesgo técnico y el esfuerzo utilizan una escala
 	inversa.
@@ -134,22 +130,17 @@
 	
 	\subsection{Cálculo del puntaje ponderado}
 	
-	El puntaje de cada requisito se obtiene mediante la
-	siguiente expresión:
+	Calculamos el puntaje de cada requisito mediante la siguiente expresión:
 	
 	\begin{equation}
 		P=0{,}40V+0{,}30R+0{,}30E
 	\end{equation}
 	
-	El resultado se encuentra entre 1 y 5. Los requisitos
-	se ordenan de mayor a menor puntaje y posteriormente
-	se comparan con la clasificación MoSCoW acordada por
-	el grupo.
+	El resultado se encuentra entre 1 y 5. Ordenamos los requisitos de mayor a menor puntaje y posteriormente los comparamos con la clasificación MoSCoW que acordemos.
 	
 	Como ejemplo ilustrativo, si un requisito recibe una
 	valoración de 5 en valor de negocio, 4 en riesgo técnico
-	y 3 en esfuerzo, su puntaje se calcula de la siguiente
-	manera:
+	y 3 en esfuerzo, calculamos su puntaje de la siguiente manera:
 	
 	\begin{align*}
 		P &= 0{,}40(5)+0{,}30(4)+0{,}30(3)\\
@@ -159,17 +150,11 @@
 	
 	\subsection{Valoración de los requisitos}
 	
-	Las puntuaciones de valor de negocio, riesgo técnico y
-	esfuerzo deben establecerse mediante la participación de
-	los cuatro roles representados en la simulación.
+	Debemos establecer las puntuaciones de valor de negocio, riesgo técnico y esfuerzo con la participación de los cuatro roles que representamos en la simulación.
 	
-	La valoración técnica considera las dependencias entre
-	requisitos, las integraciones externas, la seguridad de
-	los datos y los recursos necesarios para implementar la
-	primera versión del sistema de inscripciones universitarias.
+	En nuestra valoración técnica consideramos las dependencias entre requisitos, las integraciones externas, la seguridad de los datos y los recursos necesarios para implementar la primera versión del sistema de inscripciones universitarias.
 	
-	Para preparar la negociación, se identifican los siguientes
-	aspectos técnicos de cada requisito:
+	Para preparar la negociación, identificamos los siguientes aspectos técnicos de cada requisito:
 	
 	\begin{center}
 		\begin{tabularx}{\textwidth}{@{}lY@{}}
@@ -190,17 +175,11 @@
 		\end{tabularx}
 	\end{center}
 	
-	Estos aspectos constituyen elementos de análisis previo
-	a la votación. Las puntuaciones definitivas deberán
-	corresponder a los acuerdos alcanzados durante la
-	negociación grupal.
+	Consideramos estos aspectos antes de la votación. Debemos registrar las puntuaciones definitivas conforme a los acuerdos que alcancemos durante la negociación.
 	
 	\subsection{Propuesta preliminar de valoración}
 	
-	La siguiente tabla contiene estimaciones de ejemplo para discutir
-	con el desarrollador y los demás roles. No constituye una votación
-	realizada ni un acuerdo del grupo. Los valores deberán revisarse
-	según la tarjeta de rol y las condiciones técnicas conocidas.
+	Presentamos estimaciones de ejemplo para discutir desde el rol de desarrollo con los demás roles. No las presentamos como una votación realizada ni como un acuerdo colectivo. Debemos revisar los valores según la tarjeta de rol y las condiciones técnicas conocidas.
 	
 	\begin{center}
 		\begin{tabular}{lccc}
@@ -223,10 +202,7 @@
 	
 	\subsection{Justificación preliminar de las valoraciones}
 	
-	Las siguientes hipótesis sirven para revisar las puntuaciones
-	propuestas. No representan estimaciones verificadas de tiempo,
-	riesgo ni acuerdos de la negociación. Se deben contrastar con
-	la tarjeta del desarrollador y las posiciones de los demás roles.
+	Utilizamos las siguientes hipótesis para revisar las puntuaciones propuestas. No las consideramos estimaciones verificadas de tiempo o riesgo ni acuerdos de la negociación. Debemos contrastarlas con la tarjeta del desarrollador y las posiciones de los demás roles.
 	
 	\begin{description}
 		\item[R-01 ($V=5$, $R=4$, $E=3$).] La inscripción en línea
@@ -256,7 +232,7 @@
 		\item[R-06 ($V=5$, $R=2$, $E=2$).] La integración aporta los
 		datos necesarios para las inscripciones. Mientras no se confirme
 		la disponibilidad y compatibilidad de las interfaces existentes,
-		se considera una hipótesis de riesgo y esfuerzo altos.
+		consideramos una hipótesis de riesgo y esfuerzo altos.
 		
 		\item[R-07 ($V=5$, $R=2$, $E=2$).] Atender a 3000 usuarios
 		concurrentes con respuestas inferiores a tres segundos en el
@@ -282,10 +258,7 @@
 	
 	\subsection{Cálculo y orden preliminar}
 	
-	Al aplicar la ecuación (1) a las estimaciones de ejemplo se obtiene
-	la siguiente clasificación provisional. Los requisitos con igual
-	puntaje comparten posición; el grupo deberá confirmar el tratamiento
-	de los empates. Esta tabla no constituye el resultado de la votación colectiva.
+	Al aplicar la ecuación (1) a las estimaciones de ejemplo, obtenemos la siguiente clasificación provisional. Asignamos la misma posición a los requisitos empatados y debemos confirmar este criterio. No presentamos esta tabla como el resultado de la votación colectiva.
 	
 	\begin{center}
 		\begin{tabular}{lccccc}
@@ -308,42 +281,65 @@
 	
 	\subsection{Aspectos para contrastar con MoSCoW}
 	
-	Para la revisión grupal, se propone comprobar si las dependencias
+	Para nuestra revisión, proponemos comprobar si las dependencias
 	académicas (R-06), las exigencias de rendimiento (R-07) y la protección
 	de datos (R-10) requieren una prioridad distinta de la sugerida por
 	el puntaje. Un resultado bajo debido al riesgo o al esfuerzo no
-	implica que un requisito obligatorio pueda excluirse. La comparación
-	específica queda pendiente de la clasificación MoSCoW acordada.
+	implica que un requisito obligatorio pueda excluirse. Completaremos la comparación definitiva cuando acordemos la clasificación MoSCoW.
 	
-	\subsection{Resultados de la votación}
 	
-	Pendiente de registrar los valores consensuados, recalcular los puntajes
-	y contrastar el orden con la clasificación MoSCoW del grupo.
+\subsection{Comparación preliminar con la propuesta MoSCoW}
+
+Contrastamos las puntuaciones preliminares de la sección anterior con las categorías propuestas desde gerencia. No sustituimos con esta comparación los resultados consensuados de la votación colectiva.
+
+\begin{center}
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}lccL{1.6cm}Y@{}}
+\toprule
+ID & $P$ & Orden & MoSCoW & Diferencia y aspecto por revisar\\
+\midrule
+R-01 & 4{,}1 & 1 & Must & Observamos coincidencia en la importancia del proceso principal de inscripción.\\
+R-02 & 3{,}8 & 5 & Must & La validación de cupos y prerrequisitos es necesaria aunque su complejidad reduzca el puntaje.\\
+R-03 & 2{,}4 & 9 & Could & El puntaje bajo concuerda con aplazar la integración de pagos. Debemos precisar si queda fuera de esta versión.\\
+R-04 & 4{,}1 & 1 & Should & El primer lugar compartido y el acuerdo registrado sobre integridad de la bitácora justifican revisar si corresponde Must.\\
+R-05 & 4{,}0 & 3 & Should & Su puntaje refleja un esfuerzo estimado bajo; debemos confirmar cómo se aprobarán las excepciones.\\
+R-06 & 3{,}2 & 7 & Must & El riesgo de integración reduce el puntaje, pero la inscripción depende de los datos académicos.\\
+R-07 & 3{,}2 & 7 & Must & Las pruebas de carga y la infraestructura elevan el esfuerzo sin eliminar la necesidad de rendimiento.\\
+R-08 & 1{,}7 & 10 & Won't & La aplicación nativa añade esfuerzo; el sistema web permite cubrir el proceso principal.\\
+R-09 & 4{,}0 & 3 & Should & Los reportes pueden obtener un puntaje alto por su esfuerzo estimado bajo sin ser imprescindibles para inscribirse.\\
+R-10 & 3{,}8 & 5 & Must & El esfuerzo de seguridad reduce el puntaje, pero no elimina la exigencia de protección de datos.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection{Resultados de la votación}
+
+\textbf{Resultados preliminares, pendientes de validación grupal.}
+En la tabla consolidamos las puntuaciones propuestas, su cálculo ponderado y la comparación con la postura inicial de gerencia. Asignamos la misma posición a los requisitos empatados. No presentamos estos valores como resultado de una votación colectiva confirmada.
+
+\begin{center}
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}lcccccY@{}}
+\toprule
+ID & V & R & E & P & Orden & Diferencia con MoSCoW y explicación\\
+\midrule
+R-01 & 5 & 4 & 3 & 4{,}1 & 1 & Must: prioridad alta, coherente con el objetivo central.\\
+R-04 & 5 & 4 & 3 & 4{,}1 & 1 & Should: primer lugar compartido; revisar Must por la integridad de la bitácora.\\
+R-05 & 4 & 4 & 4 & 4{,}0 & 3 & Should: puntaje alto por riesgo y esfuerzo estimados bajos.\\
+R-09 & 4 & 4 & 4 & 4{,}0 & 3 & Should: puntaje alto por facilidad relativa, sin ser imprescindible.\\
+R-02 & 5 & 3 & 3 & 3{,}8 & 5 & Must: la validación es esencial pese al riesgo y esfuerzo medios.\\
+R-10 & 5 & 3 & 3 & 3{,}8 & 5 & Must: la obligación de protección de datos prevalece sobre el orden.\\
+R-06 & 5 & 2 & 2 & 3{,}2 & 7 & Must: dependencia académica pese al riesgo y esfuerzo altos.\\
+R-07 & 5 & 2 & 2 & 3{,}2 & 7 & Must: rendimiento necesario pese a la complejidad técnica.\\
+R-03 & 3 & 2 & 2 & 2{,}4 & 9 & Could: puntaje bajo; confirmar si el aplazamiento implica Won't.\\
+R-08 & 2 & 2 & 1 & 1{,}7 & 10 & Won't: último lugar; el canal web cubre la inscripción.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\section{Conflictos resueltos}
 	
-	\begin{tabularx}{\textwidth}{@{}lcccccY@{}}
-		\toprule
-		ID & V & R & E & P & Orden & Diferencia con MoSCoW y explicación\\
-		\midrule
-		R-01 & -- & -- & -- & -- & -- & --\\
-		R-02 & -- & -- & -- & -- & -- & --\\
-		R-03 & -- & -- & -- & -- & -- & --\\
-		R-04 & -- & -- & -- & -- & -- & --\\
-		R-05 & -- & -- & -- & -- & -- & --\\
-		R-06 & -- & -- & -- & -- & -- & --\\
-		R-07 & -- & -- & -- & -- & -- & --\\
-		R-08 & -- & -- & -- & -- & -- & --\\
-		R-09 & -- & -- & -- & -- & -- & --\\
-		R-10 & -- & -- & -- & -- & -- & --\\
-		\bottomrule
-	\end{tabularx}
-	
-	\section{Conflictos resueltos}
-	
-	Durante la negociación de los requisitos del sistema de inscripciones
-	universitarias se identifican dos conflictos relacionados con las
-	necesidades del proceso, las limitaciones de implementación y las
-	responsabilidades de control. En cada caso se consideran las posiciones
-	de los cuatro roles representados por los tres integrantes del grupo.
+	En nuestro registro de la negociación de los requisitos del sistema de inscripciones universitarias identificamos dos conflictos relacionados con las necesidades del proceso, las limitaciones de implementación y las responsabilidades de control. Consideramos las posiciones de los cuatro roles que representamos entre los tres integrantes.
 	
 	\subsection*{Conflicto 1: Implementación del pago en línea (R-03)}
 	
@@ -356,21 +352,21 @@
 		Gerente, desarrollador y usuario operativo.
 		
 		\item[\textbf{Posición del gerente (Rai Eduardo Alvarez Rubio):}]
-		Considera que el pago en línea facilita el trámite, pero no es
+		Desde gerencia, consideramos que el pago en línea facilita el trámite, pero no es
 		indispensable para que el estudiante complete su inscripción.
-		Propone mantenerlo como una funcionalidad deseable que puede
+		Proponemos mantenerlo como una funcionalidad deseable que puede
 		implementarse posteriormente, siempre que se conserve una vía
 		de pago existente.
 		
 		\item[\textbf{Posición del desarrollador (William Adrian Briones Solorzano):}]
-		Considera que la integración con una pasarela externa implica
+		Desde desarrollo, consideramos que la integración con una pasarela externa implica
 		trabajo adicional, coordinación con otro servicio y pruebas
 		para verificar el procesamiento correcto de las transacciones.
-		Por ello, señala que su implementación puede incrementar el
+		Por ello, señalamos que su implementación puede incrementar el
 		riesgo técnico y el esfuerzo de la primera versión.
 		
 		\item[\textbf{Posición del usuario operativo (Joseph Jeremy Rivera Rodriguez):}]
-		Desde la perspectiva del trámite de inscripción, considera que
+		Desde la perspectiva del usuario operativo, consideramos que
 		disponer de un medio de pago en línea facilitaría el proceso
 		para los estudiantes y reduciría la necesidad de realizar
 		gestiones adicionales fuera del sistema.
@@ -381,14 +377,9 @@
 		limitaciones de tiempo, esfuerzo e integración técnica.
 		
 		\item[\textbf{Acuerdo alcanzado:}]
-		Se acuerda mantener el pago en línea fuera de las funcionalidades
+		Registramos como acuerdo mantener el pago en línea fuera de las funcionalidades
 		prioritarias de la primera versión y conservar una vía de pago
-		existente para no impedir la inscripción. El gerente acepta
-		considerar su incorporación en una versión posterior; el
-		usuario operativo acepta que la funcionalidad se difiera
-		temporalmente; y el desarrollador puede concentrar sus esfuerzos
-		iniciales en el proceso principal de inscripción sin asumir
-		desde el comienzo la integración con la pasarela externa.
+		existente para no impedir la inscripción. Desde gerencia, aceptamos considerar su incorporación en una versión posterior; desde el rol operativo, aceptamos diferir temporalmente la funcionalidad; y desde desarrollo, podemos concentrar nuestros esfuerzos iniciales en el proceso principal de inscripción sin asumir desde el comienzo la integración con la pasarela externa.
 	\end{description}
 	
 	\subsection*{Conflicto 2: Registro y trazabilidad de las operaciones (R-04)}
@@ -403,21 +394,21 @@
 		Gerente, desarrollador y auditor.
 		
 		\item[\textbf{Posición del gerente (Rai Eduardo Alvarez Rubio):}]
-		Considera importante conservar un registro de las operaciones
+		Desde gerencia, consideramos importante conservar un registro de las operaciones
 		para atender reclamos y conocer los cambios realizados. Sin
-		embargo, propone comenzar con una bitácora básica que permita
+		embargo, proponemos comenzar con una bitácora básica que permita
 		registrar las acciones sensibles, sin ampliar innecesariamente
 		el alcance de la primera versión.
 		
 		\item[\textbf{Posición del desarrollador (William Adrian Briones Solorzano):}]
-		Considera que la bitácora debe contemplar mecanismos que
+		Desde desarrollo, consideramos que la bitácora debe contemplar mecanismos que
 		garanticen la integridad de los registros y eviten su
-		modificación. También debe considerar el esfuerzo técnico
+		modificación. También debemos considerar el esfuerzo técnico
 		necesario para registrar correctamente las operaciones
 		realizadas en el sistema.
 		
 		\item[\textbf{Posición del auditor (Joseph Jeremy Rivera Rodriguez):}]
-		Considera necesario conservar evidencia confiable de las
+		Desde auditoría, consideramos necesario conservar evidencia confiable de las
 		inscripciones, modificaciones y anulaciones. El registro debe
 		permitir identificar quién realizó cada operación, cuándo
 		ocurrió y cuál fue su motivo, evitando que la información
@@ -430,34 +421,39 @@
 		de garantizar la integridad y trazabilidad de los registros.
 		
 		\item[\textbf{Acuerdo alcanzado:}]
-		Se acuerda conservar el registro de las tres operaciones
+		Registramos como acuerdo conservar el registro de las tres operaciones
 		establecidas en el requisito: inscripción, modificación y
 		anulación. La bitácora deberá incluir usuario, fecha, hora
 		y motivo, y proteger los registros contra modificaciones.
-		El gerente acepta mantener estas condiciones esenciales
-		en lugar de limitar el registro a una bitácora incompleta;
-		el desarrollador acepta contemplar los mecanismos necesarios
-		para proteger la información; y el auditor acepta que el
-		alcance se concentre en las operaciones indicadas por el
-		requisito, sin incorporar registros adicionales que no
-		formen parte de este.
+		Desde gerencia, aceptamos mantener estas condiciones esenciales en lugar de limitar el registro a una bitácora incompleta; desde desarrollo, aceptamos contemplar los mecanismos necesarios para proteger la información; y desde auditoría, aceptamos concentrar el alcance en las operaciones indicadas por el requisito, sin incorporar registros adicionales.
 	\end{description}
 	
 	
-	\section{Declaración de uso de IA}
 	
-	Durante la elaboración del presente documento se utilizaron herramientas de inteligencia artificial como apoyo en la redacción, organización y presentación del contenido. Las herramientas empleadas fueron las siguientes:
+\subsection*{Aspectos pendientes de validación grupal}
+
+Para cerrar la actividad debemos confirmar la clasificación de R-03
+(Could o Won't) y R-04 (Should o Must), comprobar que los acuerdos
+registrados corresponden a la negociación real y utilizar los tipos
+de conflicto previstos por la guía. Como propuesta de clasificación,
+R-03 puede corresponder a un conflicto de intereses y R-04 a uno de
+valores o de intereses, según las posiciones efectivamente expresadas.
+También debemos confirmar las treinta valoraciones y el tratamiento de los empates antes de completar la tabla definitiva.
+
+\section{Declaración de uso de IA}
+	
+	Durante la elaboración de nuestro documento utilizamos herramientas de inteligencia artificial como apoyo en la redacción, organización y presentación del contenido. Empleamos las siguientes herramientas:
 	
 	\begin{itemize}
 		\item \textbf{ChatGPT (GPT-6):}
-		Se utilizó para revisar y corregir errores gramaticales y ortográficos, identificar el uso repetitivo de conectores, mejorar la fluidez de las oraciones y elevar la calidad de la redacción académica del documento. También se empleó como apoyo para revisar la claridad, coherencia y organización de los textos elaborados.
+		Utilizamos esta herramienta para revisar y corregir errores gramaticales y ortográficos, identificar el uso repetitivo de conectores, mejorar la fluidez de las oraciones y elevar la calidad de la redacción académica del documento. También la empleamos como apoyo para revisar la claridad, coherencia y organización de los textos elaborados.
 		
 		\item \textbf{Claude:}
-		Se utilizó como apoyo para definir y organizar la estructura del documento en \LaTeX, elaborar y ajustar el código fuente, dar formato a las tablas y secciones, y facilitar la organización del contenido conforme a los requerimientos de la actividad. Además, se empleó para apoyar la redacción y estructuración de los apartados del trabajo.
+		Utilizamos esta herramienta como apoyo para definir y organizar la estructura del documento en \LaTeX, elaborar y ajustar el código fuente, dar formato a las tablas y secciones, y facilitar la organización del contenido conforme a los requerimientos de la actividad. Además, la empleamos para apoyar la redacción y estructuración de los apartados del trabajo.
 	\end{itemize}
 	
 	\noindent\textbf{Verificación del contenido:}
-	Los resultados proporcionados por las herramientas de inteligencia artificial fueron revisados por los integrantes del grupo, quienes conservaron la responsabilidad sobre el contenido, la pertinencia de la información y la versión final del documento.
+	Somos responsables de revisar los resultados proporcionados por las herramientas de inteligencia artificial, comprobar la pertinencia de la información y verificar la versión final de nuestro documento. También utilizamos ChatGPT como apoyo para proponer puntuaciones preliminares, calcular prioridades y revisar la redacción; debemos contrastar estas propuestas con nuestra negociación real.
 	
 	
 	

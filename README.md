@@ -7,11 +7,10 @@ Repositorio de trabajo de la asignatura Ingeniería de Requerimientos (ISR-401).
 El informe y sus fuentes están en [`formativas/GA-SIM-01/`](formativas/GA-SIM-01/):
 
 - `main.tex`: informe editable.
-- `referencias.bib`: bibliografía IEEE.
 - `main.pdf`: informe compilado.
 - `compilar.py`: script para regenerar el PDF.
 
-### Compilar
+### Compilar con Tectonic
 
 Necesitas Python 3 y Tectonic. Desde la raíz del repositorio ejecuta:
 
@@ -19,4 +18,16 @@ Necesitas Python 3 y Tectonic. Desde la raíz del repositorio ejecuta:
 python .\formativas\GA-SIM-01\compilar.py
 ```
 
-El script detecta Tectonic; si no está instalado, pregunta si quieres instalarlo y agregarlo al `PATH` del usuario. La primera compilación requiere conexión a Internet para descargar los paquetes LaTeX que falten. La bibliografía usa BibLaTeX con el backend BibTeX que ejecuta Tectonic.
+El script detecta Tectonic; si no está instalado, pregunta si quieres instalarlo y agregarlo al `PATH` del usuario en Windows x64. La primera compilación requiere conexión a Internet para descargar los paquetes LaTeX que falten. El archivo principal es `main.tex`; el script genera `build/main.pdf` y lo copia a `main.pdf`.
+
+### Compilación alternativa con MiKTeX o TeX Live
+
+Se requiere pdfLaTeX y los paquetes `inputenc`, `fontenc`, `babel` (español), `geometry`, `array`, `tabularx`, `booktabs`, `amsmath` y `hyperref`. Desde la raíz del repositorio:
+
+```bash
+cd formativas/GA-SIM-01
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+```
+
+Verifica que `main.pdf` se genere correctamente. No es necesario subir los archivos auxiliares de compilación.
